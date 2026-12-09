@@ -26,6 +26,6 @@ npm run dev
 
 ## Deployment
 
-`npm run build` creates the static SPA in `dist/`. See
-[docs/deployment-amplify.md](docs/deployment-amplify.md) for S3/CloudFront or
-Amplify deployment and Supabase configuration.
+Deploy to AWS Amplify with the SSR build (`npm run build:ssr`); it creates
+`.amplify-hosting/`. See [docs/deployment-amplify.md](docs/deployment-amplify.md)
+for Amplify setup, Supabase environment variables, and database guidance.
